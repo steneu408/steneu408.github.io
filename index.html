@@ -1,0 +1,1027 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Portfólio de Stefany Neu, estudante de Análise e Desenvolvimento de Sistemas."
+    />
+
+    <title>Stefany Neu | Portfólio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Devicon -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- =========================
+         MENU DE NAVEGAÇÃO
+    ========================= -->
+
+    <header class="header">
+      <nav class="navbar">
+        <a href="#inicio" class="logo">SN<span>.</span></a>
+
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="#inicio" data-i18n="navHome">Início</a></li>
+
+          <li><a href="#sobre" data-i18n="navAbout">Sobre</a></li>
+
+          <li><a href="#habilidades" data-i18n="navSkills">Habilidades</a></li>
+
+          <li><a href="#projetos" data-i18n="navProjects">Projetos</a></li>
+
+          <li><a href="#formacao" data-i18n="navEducation">Formação</a></li>
+
+          <li>
+            <a href="#experiencia" data-i18n="navExperience">Experiência</a>
+          </li>
+
+          <li><a href="#contato" data-i18n="navContact">Contato</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button id="theme-toggle" type="button" aria-label="Alternar tema">
+            ☀
+          </button>
+
+          <button id="language-toggle" type="button">PT</button>
+
+          <button
+            id="menu-toggle"
+            class="menu-toggle"
+            type="button"
+            aria-label="Abrir menu"
+            aria-expanded="false"
+            aria-controls="nav-menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- =========================
+           PÁGINA INICIAL - HERO
+      ========================= -->
+
+      <section class="hero" id="inicio">
+        <div class="hero-content">
+          <div class="availability">
+            <span class="status-dot"></span>
+
+            <span data-i18n="availability">
+              Disponível para oportunidades
+            </span>
+          </div>
+
+          <p class="hero-greeting" data-i18n="heroGreeting">Olá, meu nome é</p>
+
+          <h1>Stefany <span>Neu.</span></h1>
+
+          <h2 data-i18n="heroRole">Desenvolvedora em formação.</h2>
+
+          <p class="hero-description" data-i18n="heroDescription">
+            Estudante de Análise e Desenvolvimento de Sistemas, apaixonada por
+            tecnologia e pela criação de soluções digitais que transformam
+            ideias em realidade.
+          </p>
+
+          <div class="hero-buttons">
+            <a
+              href="#projetos"
+              class="btn btn-primary"
+              data-i18n="viewProjects"
+            >
+              Ver projetos ↗
+            </a>
+
+            <a
+              href="assets/documents/curriculo.pdf"
+              class="btn btn-outline"
+              data-i18n="downloadResume"
+              download
+            >
+              Baixar currículo ↓
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="photo-container">
+            <img src="assets/images/perfil.jpeg" alt="Foto de Stefany Neu" />
+          </div>
+
+          <div class="floating-card card-code">&lt;/&gt;</div>
+
+          <div class="floating-card card-js">JS</div>
+
+          <div class="floating-card card-python">Python</div>
+        </div>
+      </section>
+
+      <!-- =========================
+           SOBRE MIM
+      ========================= -->
+
+      <section class="about section" id="sobre">
+        <div class="section-header">
+          <span class="section-label" data-i18n="aboutLabel">
+            01 — Sobre mim
+          </span>
+
+          <h2 class="section-title">
+            <span class="translated-title" data-i18n="aboutTitle">
+              Conheça um pouco sobre mim </span
+            ><span>.</span>
+          </h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-card about-intro">
+            <span class="card-icon">👩‍💻</span>
+
+            <h3 data-i18n="aboutWho">Quem sou eu</h3>
+
+            <p data-i18n="aboutText1">
+              Sou estudante de Análise e Desenvolvimento de Sistemas na PUCPR,
+              com formação técnica em Desenvolvimento de Sistemas.
+            </p>
+
+            <p data-i18n="aboutText2">
+              Tenho interesse em desenvolvimento de software, automação e
+              inteligência artificial. Busco constantemente aprimorar meus
+              conhecimentos por meio de projetos práticos e novos desafios.
+            </p>
+          </article>
+
+          <article class="about-card">
+            <span class="card-icon">🎓</span>
+
+            <h3 data-i18n="aboutEducation">Formação acadêmica</h3>
+
+            <p data-i18n="aboutDegree">Análise e Desenvolvimento de Sistemas</p>
+
+            <p data-i18n="aboutInstitution">PUCPR — Em andamento</p>
+          </article>
+
+          <article class="about-card">
+            <span class="card-icon">💻</span>
+
+            <h3 data-i18n="aboutInterests">Áreas de interesse</h3>
+
+            <div class="interest-tags">
+              <span data-i18n="interestWeb"> Desenvolvimento Web </span>
+
+              <span data-i18n="interestAI"> Inteligência Artificial </span>
+
+              <span data-i18n="interestAutomation"> Automação </span>
+            </div>
+          </article>
+
+          <article class="about-card">
+            <span class="card-icon">📍</span>
+
+            <h3 data-i18n="aboutLocation">Localização</h3>
+
+            <p data-i18n="locationText">Curitiba e região — PR, Brasil</p>
+          </article>
+
+          <article class="about-card">
+            <span class="card-icon">🎯</span>
+
+            <h3 data-i18n="aboutGoal">Objetivo profissional</h3>
+
+            <p data-i18n="goalText">
+              Conquistar uma oportunidade na área de tecnologia, contribuindo
+              com soluções inovadoras e evoluindo profissionalmente.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- =========================
+           HABILIDADES
+      ========================= -->
+
+      <section class="skills section" id="habilidades">
+        <div class="section-header">
+          <span class="section-label" data-i18n="skillsLabel">
+            02 — Habilidades
+          </span>
+
+          <h2 class="section-title">
+            <span class="translated-title" data-i18n="skillsTitle">
+              Tecnologias que utilizo </span
+            ><span>.</span>
+          </h2>
+
+          <p class="section-description" data-i18n="skillsDescription">
+            Ferramentas e tecnologias que utilizo no desenvolvimento dos meus
+            projetos.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Front-end -->
+
+          <article class="skill-category">
+            <h3 data-i18n="skillsFrontend">Front-end</h3>
+
+            <div class="skill-items">
+              <div class="skill-item">
+                <i class="devicon-html5-plain colored"></i>
+                <span>HTML5</span>
+              </div>
+
+              <div class="skill-item">
+                <i class="devicon-css3-plain colored"></i>
+                <span>CSS3</span>
+              </div>
+
+              <div class="skill-item">
+                <i class="devicon-javascript-plain colored"></i>
+                <span>JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Back-end e banco de dados -->
+
+          <article class="skill-category">
+            <h3 data-i18n="skillsBackend">Back-end e banco de dados</h3>
+
+            <div class="skill-items">
+              <div class="skill-item">
+                <i class="devicon-python-plain colored"></i>
+                <span>Python</span>
+              </div>
+
+              <div class="skill-item">
+                <i class="devicon-java-plain colored"></i>
+                <span>Java</span>
+              </div>
+
+              <div class="skill-item">
+                <i class="devicon-mysql-plain colored"></i>
+                <span>MySQL</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Ferramentas e análise de dados -->
+
+          <article class="skill-category">
+            <h3 data-i18n="skillsTools">Ferramentas e análise de dados</h3>
+
+            <div class="skill-items">
+              <div class="skill-item">
+                <i class="devicon-git-plain colored"></i>
+                <span>Git</span>
+              </div>
+
+              <div class="skill-item">
+                <i class="devicon-github-original"></i>
+                <span>GitHub</span>
+              </div>
+
+              <div class="skill-item">
+                <i class="devicon-vscode-plain colored"></i>
+                <span>VS Code</span>
+              </div>
+
+              <div class="skill-item">
+                <span class="custom-skill-icon powerbi-icon">BI</span>
+                <span>Power BI</span>
+              </div>
+
+              <div class="skill-item">
+                <span class="custom-skill-icon excel-icon">X</span>
+                <span>Excel</span>
+              </div>
+
+              <div class="skill-item">
+                <span class="custom-skill-icon vba-icon">VBA</span>
+                <span>VBA</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- =========================
+     PROJETOS
+========================= -->
+
+      <section class="projects section" id="projetos">
+        <div class="section-header">
+          <span class="section-label" data-i18n="projectsLabel">
+            03 — Projetos
+          </span>
+
+          <h2 class="section-title">
+            <span class="translated-title" data-i18n="projectsTitle">
+              Projetos que desenvolvi </span
+            ><span>.</span>
+          </h2>
+
+          <p class="section-description" data-i18n="projectsDescription">
+            Conheça meus projetos e a aplicação prática dos meus conhecimentos
+            em tecnologia.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-image">
+              <img
+                src="assets/images/projects/shopnew.webp"
+                alt="Página inicial da loja virtual Shop New"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="project-content">
+              <span class="project-category" data-i18n="projectCategory">
+                Projeto em destaque · TCC
+              </span>
+
+              <h3>Shop New — E-commerce</h3>
+
+              <p class="project-description" data-i18n="projectDescription">
+                Projeto front-end de uma loja virtual, desenvolvido a partir da
+                adaptação e personalização de um template.
+              </p>
+
+              <div class="project-tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Bootstrap</span>
+                <span>jQuery</span>
+              </div>
+
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary project-details-btn"
+                  data-project="shopnew"
+                  data-i18n="projectDetails"
+                >
+                  Ver detalhes ↗
+                </button>
+
+                <a
+                  href="https://github.com/steneu408/TCC-Shop-New"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline"
+                >
+                  <i class="devicon-github-original"></i>
+
+                  <span data-i18n="sourceCode"> Código-fonte </span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- =========================
+     FORMAÇÃO ACADÊMICA
+========================== -->
+
+      <section class="education section" id="formacao">
+        <div class="section-header">
+          <span class="section-label" data-i18n="educationLabel">
+            04 — Formação acadêmica
+          </span>
+
+          <h2 class="section-title">
+            <span class="translated-title" data-i18n="educationTitle">
+              Minha formação </span
+            ><span>.</span>
+          </h2>
+
+          <p class="section-description" data-i18n="educationDescription">
+            Minha trajetória de aprendizado e desenvolvimento contínuo.
+          </p>
+        </div>
+
+        <div class="education-grid">
+          <!-- Graduação -->
+
+          <article class="education-card">
+            <div class="education-icon">🎓</div>
+
+            <div class="education-content">
+              <span
+                class="education-status in-progress"
+                data-i18n="statusProgress"
+              >
+                Em andamento
+              </span>
+
+              <h3 data-i18n="degreeName">
+                Análise e Desenvolvimento de Sistemas
+              </h3>
+
+              <p class="education-institution">
+                Pontifícia Universidade Católica do Paraná — PUCPR
+              </p>
+
+              <p class="education-period" data-i18n="degreePeriod">
+                Fev. 2025 — Ago. 2027 (previsão)
+              </p>
+
+              <p class="education-description" data-i18n="degreeDescription">
+                Graduação tecnológica com foco em desenvolvimento de software,
+                programação, banco de dados e engenharia de software.
+              </p>
+            </div>
+          </article>
+
+          <!-- Curso técnico -->
+
+          <article class="education-card">
+            <div class="education-icon">💻</div>
+
+            <div class="education-content">
+              <span
+                class="education-status completed"
+                data-i18n="statusCompleted"
+              >
+                Concluído
+              </span>
+
+              <h3 data-i18n="technicalName">
+                Técnico em Desenvolvimento de Sistemas
+              </h3>
+
+              <p class="education-institution">CEEP — Fazenda Rio Grande</p>
+
+              <p class="education-period" data-i18n="technicalPeriod">
+                Fev. 2022 — Dez. 2024
+              </p>
+
+              <p class="education-description" data-i18n="technicalDescription">
+                Ensino médio integrado à formação técnica em Desenvolvimento de
+                Sistemas, com estudos em programação e desenvolvimento de
+                aplicações.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="education-subtitle" data-i18n="complementaryCourses">
+          Cursos complementares
+        </h3>
+
+        <div class="courses-grid">
+          <!-- Inglês -->
+
+          <article class="course-card">
+            <div class="education-icon">🌐</div>
+
+            <span
+              class="education-status completed"
+              data-i18n="statusCompleted"
+            >
+              Concluído
+            </span>
+
+            <h3 data-i18n="englishCourse">Inglês</h3>
+
+            <p class="education-institution">Wizard</p>
+
+            <p class="education-period" data-i18n="englishPeriod">
+              2020 — Dez. 2025
+            </p>
+
+            <p class="education-description" data-i18n="englishDescription">
+              Nível intermediário de inglês.
+            </p>
+          </article>
+
+          <!-- Informática -->
+
+          <article class="course-card">
+            <div class="education-icon">🖥️</div>
+
+            <span
+              class="education-status in-progress"
+              data-i18n="statusProgress"
+            >
+              Em andamento
+            </span>
+
+            <h3 data-i18n="computerCourse">Informática</h3>
+
+            <p class="education-institution">Prepara Cursos</p>
+
+            <p class="education-period" data-i18n="computerPeriod">
+              Out. 2025 — 2028 (previsão)
+            </p>
+
+            <p class="education-description" data-i18n="computerDescription">
+              Formação complementar em informática, produtividade e ferramentas
+              digitais.
+            </p>
+
+            <button
+              type="button"
+              class="course-link"
+              id="modules-open"
+              data-i18n="viewModules"
+            >
+              Ver módulos ↗
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <!-- =========================
+     EXPERIÊNCIA PROFISSIONAL
+========================== -->
+
+      <section class="experience section" id="experiencia">
+        <div class="section-header">
+          <span class="section-label" data-i18n="experienceLabel">
+            05 — Experiência profissional
+          </span>
+
+          <h2 class="section-title">
+            <span class="translated-title" data-i18n="experienceTitle">
+              Minha trajetória profissional </span
+            ><span>.</span>
+          </h2>
+
+          <p class="section-description" data-i18n="experienceSubtitle">
+            Experiências que contribuíram para meu crescimento técnico e
+            profissional.
+          </p>
+        </div>
+
+        <div class="experience-timeline">
+          <article class="experience-item">
+            <div class="timeline-marker">💼</div>
+
+            <div class="experience-card">
+              <span class="experience-period" data-i18n="experiencePeriod">
+                Nov. 2025 — Set. 2026
+              </span>
+
+              <h3>Positivo Tecnologia</h3>
+
+              <p class="experience-role" data-i18n="experienceRole">
+                Estágio educacional com foco em tecnologia
+              </p>
+
+              <p
+                class="experience-description"
+                data-i18n="experienceDescription"
+              >
+                Experiência no acompanhamento de demandas, organização de
+                informações e utilização de ferramentas corporativas.
+              </p>
+
+              <h4 data-i18n="mainActivities">Principais atividades</h4>
+
+              <ul class="experience-activities">
+                <li data-i18n="activity1">
+                  Gestão e acompanhamento de chamados.
+                </li>
+
+                <li data-i18n="activity2">
+                  Organização de dados e informações.
+                </li>
+
+                <li data-i18n="activity3">Acompanhamento de processos.</li>
+
+                <li data-i18n="activity4">
+                  Controle de demandas e atividades.
+                </li>
+              </ul>
+
+              <h4 data-i18n="toolsUsed">Ferramentas utilizadas</h4>
+
+              <div class="experience-tools">
+                <span>Zendesk</span>
+                <span>Pipedrive</span>
+                <span>ClickUp</span>
+                <span>Excel</span>
+              </div>
+
+              <h4 data-i18n="competencies">Competências desenvolvidas</h4>
+
+              <div class="experience-competencies">
+                <span data-i18n="communication"> Comunicação </span>
+
+                <span data-i18n="teamwork"> Trabalho em equipe </span>
+
+                <span data-i18n="problemSolving"> Resolução de problemas </span>
+
+                <span data-i18n="organization"> Organização </span>
+
+                <span data-i18n="adaptability"> Adaptabilidade </span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- =========================
+     CONTATO
+========================== -->
+
+      <section class="contact section" id="contato">
+        <div class="section-header contact-header">
+          <span class="section-label" data-i18n="contactLabel">
+            06 — Contato
+          </span>
+
+          <h2 class="section-title">
+            <span class="translated-title" data-i18n="contactTitle">
+              Vamos conversar </span
+            ><span>?</span>
+          </h2>
+
+          <p class="section-description" data-i18n="contactDescription">
+            Estou aberta a novas oportunidades, desafios e conexões na área de
+            tecnologia.
+          </p>
+
+          <div class="availability">
+            <span class="status-dot"></span>
+
+            <span data-i18n="availability">
+              Disponível para oportunidades
+            </span>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <!-- LinkedIn -->
+
+          <a
+            href="https://www.linkedin.com/in/stefany-neu-3148692b4"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-card"
+          >
+            <div class="contact-card-top">
+              <div class="contact-icon">
+                <i class="devicon-linkedin-plain"></i>
+              </div>
+
+              <span class="contact-arrow">↗</span>
+            </div>
+
+            <h3>LinkedIn</h3>
+
+            <p data-i18n="linkedinDescription">Vamos nos conectar</p>
+          </a>
+
+          <!-- GitHub -->
+
+          <a
+            href="https://github.com/steneu408"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-card"
+          >
+            <div class="contact-card-top">
+              <div class="contact-icon">
+                <i class="devicon-github-original"></i>
+              </div>
+
+              <span class="contact-arrow">↗</span>
+            </div>
+
+            <h3>GitHub</h3>
+
+            <p data-i18n="githubDescription">Conheça meus repositórios</p>
+          </a>
+
+          <!-- E-mail -->
+
+          <div class="contact-card">
+            <div class="contact-card-top">
+              <div class="contact-icon">✉</div>
+
+              <a
+                href="mailto:stefanyhannig2007@gmail.com"
+                class="contact-arrow"
+                aria-label="Enviar e-mail"
+              >
+                ↗
+              </a>
+            </div>
+
+            <h3 data-i18n="emailTitle">E-mail</h3>
+
+            <p class="email-address">stefanyhannig2007@gmail.com</p>
+
+            <button
+              type="button"
+              id="copy-email"
+              class="copy-email"
+              aria-live="polite"
+              data-i18n="copyEmail"
+            >
+              Copiar e-mail
+            </button>
+          </div>
+
+          <!-- Currículo -->
+
+          <a
+            href="assets/documents/curriculo.pdf"
+            download
+            class="contact-card"
+          >
+            <div class="contact-card-top">
+              <div class="contact-icon">📄</div>
+
+              <span class="contact-arrow">↓</span>
+            </div>
+
+            <h3 data-i18n="resumeTitle">Currículo</h3>
+
+            <p data-i18n="resumeDescription">Baixe meu currículo em PDF</p>
+          </a>
+        </div>
+      </section>
+
+      <!-- =========================
+     RODAPÉ
+========================== -->
+
+      <footer class="footer">
+        <div class="footer-content">
+          <a href="#inicio" class="logo"> SN<span>.</span> </a>
+
+          <div class="footer-text">
+            <p>© <span id="current-year"></span> Stefany Neu.</p>
+
+            <p data-i18n="footerDescription">
+              Desenvolvido com HTML, CSS e JavaScript.
+            </p>
+          </div>
+
+          <a
+            href="#inicio"
+            class="back-to-top"
+            aria-label="Voltar ao topo"
+            title="Voltar ao topo"
+          >
+            ↑
+          </a>
+        </div>
+      </footer>
+    </main>
+
+    <!-- =========================
+     MODAL DE PROJETOS
+========================= -->
+
+    <dialog
+      class="project-modal"
+      id="project-modal"
+      aria-labelledby="modal-title"
+    >
+      <div class="modal-content">
+        <button
+          type="button"
+          class="modal-close"
+          id="modal-close"
+          aria-label="Fechar detalhes"
+        >
+          &times;
+        </button>
+
+        <span class="project-category" data-i18n="modalCategory">
+          Detalhes do projeto
+        </span>
+
+        <h2 id="modal-title">Shop New — E-commerce</h2>
+
+        <img
+          class="modal-image"
+          src="assets/images/projects/shopnew.webp"
+          alt="Interface da loja virtual Shop New"
+        />
+
+        <h3 data-i18n="modalAbout">Sobre o projeto</h3>
+
+        <p data-i18n="modalDescription">
+          Projeto acadêmico voltado ao desenvolvimento de uma interface de
+          comércio eletrônico, utilizando tecnologias front-end.
+        </p>
+
+        <h3 data-i18n="modalContribution">Minha contribuição</h3>
+
+        <p data-i18n="contributionText">
+          Adaptação e personalização de um template para a identidade visual e
+          proposta da loja Shop New.
+        </p>
+
+        <h3 data-i18n="modalFeatures">Recursos da interface</h3>
+
+        <ul class="modal-features">
+          <li data-i18n="feature1">Catálogo e categorias de produtos</li>
+
+          <li data-i18n="feature2">Carrosséis e banners promocionais</li>
+
+          <li data-i18n="feature3">Interfaces de carrinho e checkout</li>
+
+          <li data-i18n="feature4">Páginas de cadastro e área do cliente</li>
+
+          <li data-i18n="feature5">Navegação responsiva</li>
+
+          <li data-i18n="feature6">Alternância de temas</li>
+        </ul>
+
+        <h3 data-i18n="modalTechnologies">Tecnologias utilizadas</h3>
+
+        <div class="project-tags">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript</span>
+          <span>Bootstrap</span>
+          <span>jQuery</span>
+        </div>
+
+        <div class="project-actions">
+          <a
+            href="https://github.com/steneu408/TCC-Shop-New"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >
+            <i class="devicon-github-original"></i>
+
+            <span data-i18n="repository"> Acessar repositório </span>
+          </a>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- =========================
+     MODAL DE INFORMÁTICA
+========================== -->
+
+    <dialog
+      class="project-modal"
+      id="modules-modal"
+      aria-labelledby="modules-title"
+    >
+      <div class="modal-content">
+        <button
+          type="button"
+          class="modal-close"
+          id="modules-close"
+          aria-label="Fechar módulos"
+        >
+          &times;
+        </button>
+
+        <span class="project-category" data-i18n="modulesCategory">
+          Formação complementar
+        </span>
+
+        <h2 id="modules-title" data-i18n="modulesTitle">
+          Informática — Prepara Cursos
+        </h2>
+
+        <p class="education-period" data-i18n="modulesPeriod">
+          Outubro de 2025 — 2028 (previsão)
+        </p>
+
+        <p data-i18n="modulesDescription">
+          Formação complementar voltada ao desenvolvimento de habilidades em
+          informática, produtividade e ferramentas digitais.
+        </p>
+
+        <h3 data-i18n="courseModules">Módulos do curso</h3>
+
+        <div class="modules-list">
+          <!-- Excel 2021 -->
+
+          <div class="module-item">
+            <span class="module-icon completed">✓</span>
+
+            <div class="module-info">
+              <h4>Excel 2021</h4>
+
+              <span class="module-status completed" data-i18n="statusCompleted">
+                Concluído
+              </span>
+
+              <a
+                href="assets/documents/certificates/excel-2021.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="certificate-link"
+                data-i18n="viewCertificate"
+              >
+                Visualizar certificado ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- PowerPoint 2021 -->
+
+          <div class="module-item">
+            <span class="module-icon completed">✓</span>
+
+            <div class="module-info">
+              <h4>PowerPoint 2021</h4>
+
+              <span class="module-status completed" data-i18n="statusCompleted">
+                Concluído
+              </span>
+
+              <a
+                href="assets/documents/certificates/powerpoint-2021.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="certificate-link"
+                data-i18n="viewCertificate"
+              >
+                Visualizar certificado ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- Excel Avançado Módulo I -->
+
+          <div class="module-item">
+            <span class="module-icon completed">✓</span>
+
+            <div class="module-info">
+              <h4 data-i18n="advancedExcel1">Excel 2021 Avançado — Módulo I</h4>
+
+              <span class="module-status completed" data-i18n="statusCompleted">
+                Concluído
+              </span>
+
+              <a
+                href="assets/documents/certificates/excel-avancado-modulo-1.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="certificate-link"
+                data-i18n="viewCertificate"
+              >
+                Visualizar certificado ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- Excel Avançado Módulo II -->
+
+          <div class="module-item">
+            <span class="module-icon in-progress">◷</span>
+
+            <div class="module-info">
+              <h4 data-i18n="advancedExcel2">
+                Excel 2021 Avançado — Módulo II
+              </h4>
+
+              <span
+                class="module-status in-progress"
+                data-i18n="statusProgress"
+              >
+                Em andamento
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- JavaScript -->
+    <script src="js/translations.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
